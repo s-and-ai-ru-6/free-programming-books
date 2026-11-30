@@ -1,0 +1,46 @@
+{
+  "task": "R10-T044",
+  "target_file": "more/free-programming-playgrounds.md",
+  "total_headings": 55,
+  "index_entries": 52,
+  "repeated_headings": [],
+  "misplaced_entries": [],
+  "scoped_mappings": [
+    {
+      "line_number": 61,
+      "title": "Data Structures Visualization",
+      "url": "https://www.cs.usfca.edu/~galles/visualization/Algorithms.html",
+      "assigned_category": "Algorithms",
+      "verified_category": "Algorithms",
+      "actual_subject": "Interactive animations for classic data structures and algorithms (David Galles, USF).",
+      "placement_status": "valid_placement",
+      "proposed_move": null,
+      "keyword_only_reclassified": false,
+      "allow_auto_remove": false
+    },
+    {
+      "line_number": 62,
+      "title": "The Algorithm Visualizer",
+      "url": "https://algorithm-visualizer.org",
+      "assigned_category": "Algorithms",
+      "verified_category": "Algorithms",
+      "actual_subject": "Interactive online platform that visualizes algorithms from code (Algorithm Visualizer).",
+      "placement_status": "valid_placement",
+      "proposed_move": null,
+      "keyword_only_reclassified": false,
+      "allow_auto_remove": false
+    },
+    {
+      "line_number": 63,
+      "title": "visualising data structures and algorithms through animation",
+      "url": "https://visualgo.net/en",
+      "assigned_category": "Algorithms",
+      "verified_category": "Algorithms",
+      "actual_subject": "Interactive animations for visualising data structures and algorithms (VisuAlgo).",
+      "placement_status": "valid_placement",
+      "proposed_move": null,
+      "keyword_only_reclassified": false,
+      "allow_auto_remove": false
+    }
+  ]
+}

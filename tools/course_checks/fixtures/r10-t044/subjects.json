@@ -1,0 +1,22 @@
+{
+  "https://www.cs.usfca.edu/~galles/visualization/Algorithms.html": {
+    "actual_subject": "Interactive animations for classic data structures and algorithms (David Galles, USF).",
+    "verified_category": "Algorithms"
+  },
+  "https://algorithm-visualizer.org": {
+    "actual_subject": "Interactive online platform that visualizes algorithms from code.",
+    "verified_category": "Algorithms"
+  },
+  "https://visualgo.net/en": {
+    "actual_subject": "Interactive animations for visualising data structures and algorithms (VisuAlgo).",
+    "verified_category": "Algorithms"
+  },
+  "https://fixture.example/algo-js": {
+    "actual_subject": "Browser-based algorithm sorting visualizer implemented with JavaScript canvas.",
+    "verified_category": "Algorithms"
+  },
+  "https://fixture.example/sql-sandbox": {
+    "actual_subject": "In-browser SQL query editor and relational database sandbox.",
+    "verified_category": "SQL"
+  }
+}
