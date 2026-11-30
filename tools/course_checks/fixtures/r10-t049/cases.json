@@ -1,0 +1,7 @@
+[
+ {"name": "public playlist", "status": 200, "url": "https://www.youtube.com/playlist?list=x", "body": "\"numVideosText\":{}", "expected": "playlist public without sign-in"},
+ {"name": "sign-in redirect", "status": 200, "url": "https://accounts.google.com/signin", "body": "", "expected": "sign-in required"},
+ {"name": "consent page", "status": 200, "url": "https://consent.youtube.com/m", "body": "", "expected": "unverified"},
+ {"name": "deleted or private playlist", "status": 200, "url": "https://www.youtube.com/playlist?list=x", "body": "This playlist does not exist", "expected": "unverified"},
+ {"name": "rate limited", "status": 429, "url": "https://www.youtube.com/playlist?list=x", "body": "", "expected": "unverified"}
+]
