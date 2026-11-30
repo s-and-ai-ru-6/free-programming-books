@@ -1,0 +1,55 @@
+{
+  "observation_date": "2026-11-30",
+  "cases": [
+    {
+      "line_number": 8,
+      "expected_label": "free_open",
+      "observation": {
+        "status": 200,
+        "final_url": "https://python-podcast.de/show/",
+        "body_excerpt": "Python Podcast Wir wollten über Python reden. Episodes and show notes freely readable.",
+        "error": null
+      }
+    },
+    {
+      "line_number": 9,
+      "expected_label": "registration_required",
+      "observation": {
+        "status": 401,
+        "final_url": "https://fixture.example/login",
+        "body_excerpt": "Sign in to continue",
+        "error": null
+      }
+    },
+    {
+      "line_number": 10,
+      "expected_label": "payment_required",
+      "observation": {
+        "status": 200,
+        "final_url": "https://fixture.example/paid",
+        "body_excerpt": "Members only: paid subscription required to listen.",
+        "error": null
+      }
+    },
+    {
+      "line_number": 11,
+      "expected_label": "environment_required",
+      "observation": {
+        "status": 200,
+        "final_url": "https://fixture.example/app",
+        "body_excerpt": "Desktop app required to stream episodes.",
+        "error": null
+      }
+    },
+    {
+      "line_number": 12,
+      "expected_label": "unverified",
+      "observation": {
+        "status": null,
+        "final_url": "https://fixture.example/down",
+        "body_excerpt": "",
+        "error": "probe_unavailable: timed out"
+      }
+    }
+  ]
+}

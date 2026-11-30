@@ -1,0 +1,20 @@
+{
+  "task": "R10-T039",
+  "target_file": "casts/free-podcasts-screencasts-de.md",
+  "live_probed": true,
+  "assessments": [
+    {
+      "line_number": 8,
+      "section": "Python",
+      "title": "Python Podcast",
+      "cited_official_url": "https://python-podcast.de/show/",
+      "access_label": "free_open",
+      "existing_note": "- Jochen, Dominik (podcast)",
+      "recommended_catalogue_note": "No restriction note required; current catalogue entry is accurate.",
+      "observation_date": "2026-11-30",
+      "evidence_summary": "HTTP 200 at official resource https://python-podcast.de/show/; public episodes accessible without login, payment, or special client.",
+      "credentials_stored": false,
+      "allow_auto_remove": false
+    }
+  ]
+}
