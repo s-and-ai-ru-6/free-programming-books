@@ -1,0 +1,8 @@
+* [same one](https://example.org/exact)
+* [same two](https://example.org/exact)
+* [normalized one](https://Example.org:443/book/)
+* [normalized two](https://example.org/book)
+* [fragment one](https://example.org/ref#one)
+* [fragment two](https://example.org/ref#two)
+* [edition one](https://example.org/book?edition=1)
+* [edition two](https://example.org/book?edition=2)
