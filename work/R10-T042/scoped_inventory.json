@@ -1,0 +1,31 @@
+{
+  "task": "R10-T042",
+  "target_file": "courses/free-courses-fi.md",
+  "live_probed": false,
+  "entries": [
+    {
+      "line_number": 11,
+      "section": "C\\#",
+      "title": "Jyväskylän yliopiston C#-kieli ohjelmointikurssi",
+      "url": "https://tim.jyu.fi/view/kurssit/tie/ohj1/moniste/Ohjelmointi-1",
+      "mode": "offline_scope_inventory",
+      "allow_auto_remove": false
+    },
+    {
+      "line_number": 16,
+      "section": "Other",
+      "title": "Elements of AI",
+      "url": "https://www.elementsofai.com/fi/",
+      "mode": "offline_scope_inventory",
+      "allow_auto_remove": false
+    },
+    {
+      "line_number": 17,
+      "section": "Other",
+      "title": "Koodiaapinen",
+      "url": "https://koodiaapinen.fi",
+      "mode": "offline_scope_inventory",
+      "allow_auto_remove": false
+    }
+  ]
+}

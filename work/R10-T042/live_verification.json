@@ -1,0 +1,73 @@
+{
+  "task": "R10-T042",
+  "target_file": "courses/free-courses-fi.md",
+  "live_probed": true,
+  "entries": [
+    {
+      "line_number": 11,
+      "section": "C\\#",
+      "title": "Jyväskylän yliopiston C#-kieli ohjelmointikurssi",
+      "original_url": "https://tim.jyu.fi/view/kurssit/tie/ohj1/moniste/Ohjelmointi-1",
+      "classification": "ok_direct",
+      "recommended_action": "keep_unchanged",
+      "final_official_url": "https://tim.jyu.fi/view/kurssit/tie/ohj1/moniste/Ohjelmointi-1",
+      "observation_date": "2026-11-30",
+      "requests_used": 1,
+      "budget_limit": 6,
+      "allow_auto_remove": false,
+      "hops": [
+        {
+          "hop": 1,
+          "status": 200,
+          "from_url": "https://tim.jyu.fi/view/kurssit/tie/ohj1/moniste/Ohjelmointi-1",
+          "location": null
+        }
+      ],
+      "detail": "direct HTTP 200 response with 0 redirects"
+    },
+    {
+      "line_number": 16,
+      "section": "Other",
+      "title": "Elements of AI",
+      "original_url": "https://www.elementsofai.com/fi/",
+      "classification": "ok_direct",
+      "recommended_action": "keep_unchanged",
+      "final_official_url": "https://www.elementsofai.com/fi/",
+      "observation_date": "2026-11-30",
+      "requests_used": 1,
+      "budget_limit": 6,
+      "allow_auto_remove": false,
+      "hops": [
+        {
+          "hop": 1,
+          "status": 200,
+          "from_url": "https://www.elementsofai.com/fi/",
+          "location": null
+        }
+      ],
+      "detail": "direct HTTP 200 response with 0 redirects"
+    },
+    {
+      "line_number": 17,
+      "section": "Other",
+      "title": "Koodiaapinen",
+      "original_url": "https://koodiaapinen.fi",
+      "classification": "ok_direct",
+      "recommended_action": "keep_unchanged",
+      "final_official_url": "https://koodiaapinen.fi",
+      "observation_date": "2026-11-30",
+      "requests_used": 1,
+      "budget_limit": 6,
+      "allow_auto_remove": false,
+      "hops": [
+        {
+          "hop": 1,
+          "status": 200,
+          "from_url": "https://koodiaapinen.fi",
+          "location": null
+        }
+      ],
+      "detail": "direct HTTP 200 response with 0 redirects"
+    }
+  ]
+}
