@@ -1,0 +1,45 @@
+{
+  "https://www.youtube.com/playlist?list=PLRx0vPvlEmdDHxCvAQS1_6XV4deOwfVrz": {
+    "http_status": 200,
+    "final_url": "https://www.youtube.com/playlist?list=PLRx0vPvlEmdDHxCvAQS1_6XV4deOwfVrz",
+    "observation_date": "2026-11-30",
+    "manual_decision": "keep_unchanged",
+    "manual_note": "Valid Korean course playlist."
+  },
+  "https://www.youtube.com/playlist?list=PLNvbgg5to7cfAx80VeQFW1Sq1mHGfiECo": {
+    "http_status": 200,
+    "final_url": "https://www.youtube.com/playlist?list=PLNvbgg5to7cfAx80VeQFW1Sq1mHGfiECo",
+    "observation_date": "2026-11-30",
+    "manual_decision": "keep_unchanged",
+    "manual_note": "Valid Korean course playlist."
+  },
+  "https://www.youtube.com/playlist?list=PL7mmuO705dG12pP82RPUR3wdD5dbYu9gZ": {
+    "http_status": 200,
+    "final_url": "https://www.youtube.com/playlist?list=PL7mmuO705dG12pP82RPUR3wdD5dbYu9gZ",
+    "observation_date": "2026-11-30",
+    "manual_decision": "keep_unchanged",
+    "manual_note": "Valid Korean course playlist."
+  },
+  "https://youtu.be/fixture123": {
+    "http_status": 200,
+    "final_url": "https://www.youtube.com/playlist?list=PLFixtureExpanded",
+    "observation_date": "2026-11-30",
+    "manual_decision": "manual_review_required",
+    "manual_note": "Expand shortened youtu.be link after browser confirmation."
+  },
+  "https://www.youtube.com/playlist?list=PLFixturePlatform": {
+    "http_status": 200,
+    "final_url": "https://www.youtube.com/playlist?list=PLFixturePlatform",
+    "observation_date": "2026-11-30",
+    "manual_decision": "manual_review_required",
+    "manual_note": "Remove generic '(YouTube)' platform label per CONTRIBUTING.md."
+  },
+  "https://www.youtube.com/playlist?list=PLFixture503": {
+    "http_status": 503,
+    "final_url": "https://www.youtube.com/playlist?list=PLFixture503",
+    "error": "HTTP 503 Service Unavailable",
+    "observation_date": "2026-11-30",
+    "manual_decision": "keep_and_retry_later",
+    "manual_note": "Transient failure; do not remove link solely from automated check."
+  }
+}

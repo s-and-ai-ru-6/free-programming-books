@@ -1,0 +1,118 @@
+{
+  "task": "R10-T040",
+  "target_file": "courses/free-courses-ko.md",
+  "entries_checked": 3,
+  "items": [
+    {
+      "source_line": 45,
+      "before_metadata": {
+        "line_number": 45,
+        "section": "Algorithms & Data Structures",
+        "title": "실전 알고리즘 강좌",
+        "url": "https://www.youtube.com/playlist?list=PLRx0vPvlEmdDHxCvAQS1_6XV4deOwfVrz",
+        "creator_or_note": "동빈나"
+      },
+      "observed_facts": {
+        "source_line": 45,
+        "section": "Algorithms & Data Structures",
+        "https_scheme": true,
+        "shortened_youtube_url": false,
+        "lists_youtube_as_platform": false,
+        "alphabetical_with_previous": true,
+        "http_status": 200,
+        "probe_error": null,
+        "final_url": "https://www.youtube.com/playlist?list=PLRx0vPvlEmdDHxCvAQS1_6XV4deOwfVrz",
+        "observation_date": "2026-11-30"
+      },
+      "recommendations": [
+        "no_change_needed"
+      ],
+      "after_metadata": {
+        "line_number": 45,
+        "section": "Algorithms & Data Structures",
+        "title": "실전 알고리즘 강좌",
+        "url": "https://www.youtube.com/playlist?list=PLRx0vPvlEmdDHxCvAQS1_6XV4deOwfVrz",
+        "creator_or_note": "동빈나"
+      },
+      "manual_decision": {
+        "decision": "keep_unchanged",
+        "rationale": "Confirmed HTTPS YouTube playlist URL, creator credited (동빈나), HTTP 200.",
+        "allow_auto_remove": false
+      }
+    },
+    {
+      "source_line": 46,
+      "before_metadata": {
+        "line_number": 46,
+        "section": "Algorithms & Data Structures",
+        "title": "알고리즘 강좌",
+        "url": "https://www.youtube.com/playlist?list=PLNvbgg5to7cfAx80VeQFW1Sq1mHGfiECo",
+        "creator_or_note": "권오흠"
+      },
+      "observed_facts": {
+        "source_line": 46,
+        "section": "Algorithms & Data Structures",
+        "https_scheme": true,
+        "shortened_youtube_url": false,
+        "lists_youtube_as_platform": false,
+        "alphabetical_with_previous": true,
+        "http_status": 200,
+        "probe_error": null,
+        "final_url": "https://www.youtube.com/playlist?list=PLNvbgg5to7cfAx80VeQFW1Sq1mHGfiECo",
+        "observation_date": "2026-11-30"
+      },
+      "recommendations": [
+        "no_change_needed"
+      ],
+      "after_metadata": {
+        "line_number": 46,
+        "section": "Algorithms & Data Structures",
+        "title": "알고리즘 강좌",
+        "url": "https://www.youtube.com/playlist?list=PLNvbgg5to7cfAx80VeQFW1Sq1mHGfiECo",
+        "creator_or_note": "권오흠"
+      },
+      "manual_decision": {
+        "decision": "keep_unchanged",
+        "rationale": "Confirmed HTTPS YouTube playlist URL, creator credited (권오흠), HTTP 200.",
+        "allow_auto_remove": false
+      }
+    },
+    {
+      "source_line": 47,
+      "before_metadata": {
+        "line_number": 47,
+        "section": "Algorithms & Data Structures",
+        "title": "이상진의 자료구조 (2017)",
+        "url": "https://www.youtube.com/playlist?list=PL7mmuO705dG12pP82RPUR3wdD5dbYu9gZ",
+        "creator_or_note": "프리렉"
+      },
+      "observed_facts": {
+        "source_line": 47,
+        "section": "Algorithms & Data Structures",
+        "https_scheme": true,
+        "shortened_youtube_url": false,
+        "lists_youtube_as_platform": false,
+        "alphabetical_with_previous": true,
+        "http_status": 200,
+        "probe_error": null,
+        "final_url": "https://www.youtube.com/playlist?list=PL7mmuO705dG12pP82RPUR3wdD5dbYu9gZ",
+        "observation_date": "2026-11-30"
+      },
+      "recommendations": [
+        "no_change_needed"
+      ],
+      "after_metadata": {
+        "line_number": 47,
+        "section": "Algorithms & Data Structures",
+        "title": "이상진의 자료구조 (2017)",
+        "url": "https://www.youtube.com/playlist?list=PL7mmuO705dG12pP82RPUR3wdD5dbYu9gZ",
+        "creator_or_note": "프리렉"
+      },
+      "manual_decision": {
+        "decision": "keep_unchanged",
+        "rationale": "Confirmed HTTPS YouTube playlist URL, creator credited (프리렉), HTTP 200.",
+        "allow_auto_remove": false
+      }
+    }
+  ]
+}
