@@ -1,0 +1,136 @@
+{
+  "task": "R10-T042",
+  "tool_version": "python 3.14.6",
+  "status": "PASS",
+  "cases_passed": 7,
+  "scoped_entries_found": 3,
+  "negative_assertion_verified": true,
+  "case_results": [
+    {
+      "title": "Fixture Direct 200",
+      "line_number": 9,
+      "expected": {
+        "line_number": 9,
+        "title": "Fixture Direct 200",
+        "classification": "ok_direct",
+        "final_official_url": "https://fixture.example/ok"
+      },
+      "actual": {
+        "classification": "ok_direct",
+        "final_official_url": "https://fixture.example/ok",
+        "allow_auto_remove": false,
+        "observation_date": "2026-11-30",
+        "requests_used": 1
+      },
+      "passed": true
+    },
+    {
+      "title": "Fixture Moved 301",
+      "line_number": 10,
+      "expected": {
+        "line_number": 10,
+        "title": "Fixture Moved 301",
+        "classification": "moved_permanently",
+        "final_official_url": "https://fixture.example/new-official/"
+      },
+      "actual": {
+        "classification": "moved_permanently",
+        "final_official_url": "https://fixture.example/new-official/",
+        "allow_auto_remove": false,
+        "observation_date": "2026-11-30",
+        "requests_used": 2
+      },
+      "passed": true
+    },
+    {
+      "title": "Fixture Temporary 302",
+      "line_number": 15,
+      "expected": {
+        "line_number": 15,
+        "title": "Fixture Temporary 302",
+        "classification": "temporary_redirect",
+        "final_official_url": "https://fixture.example/maintenance-mirror"
+      },
+      "actual": {
+        "classification": "temporary_redirect",
+        "final_official_url": "https://fixture.example/maintenance-mirror",
+        "allow_auto_remove": false,
+        "observation_date": "2026-11-30",
+        "requests_used": 2
+      },
+      "passed": true
+    },
+    {
+      "title": "Fixture Redirect Loop",
+      "line_number": 16,
+      "expected": {
+        "line_number": 16,
+        "title": "Fixture Redirect Loop",
+        "classification": "redirect_loop",
+        "final_official_url": null
+      },
+      "actual": {
+        "classification": "redirect_loop",
+        "final_official_url": null,
+        "allow_auto_remove": false,
+        "observation_date": "2026-11-30",
+        "requests_used": 2
+      },
+      "passed": true
+    },
+    {
+      "title": "Fixture Timeout",
+      "line_number": 17,
+      "expected": {
+        "line_number": 17,
+        "title": "Fixture Timeout",
+        "classification": "transient_failure",
+        "final_official_url": null
+      },
+      "actual": {
+        "classification": "transient_failure",
+        "final_official_url": null,
+        "allow_auto_remove": false,
+        "observation_date": "2026-11-30",
+        "requests_used": 1
+      },
+      "passed": true
+    },
+    {
+      "title": "Fixture Login Wall",
+      "line_number": 18,
+      "expected": {
+        "line_number": 18,
+        "title": "Fixture Login Wall",
+        "classification": "login_wall",
+        "final_official_url": "https://fixture.example/login"
+      },
+      "actual": {
+        "classification": "login_wall",
+        "final_official_url": "https://fixture.example/login",
+        "allow_auto_remove": false,
+        "observation_date": "2026-11-30",
+        "requests_used": 1
+      },
+      "passed": true
+    },
+    {
+      "title": "Fixture Rate Limit 429",
+      "line_number": 19,
+      "expected": {
+        "line_number": 19,
+        "title": "Fixture Rate Limit 429",
+        "classification": "transient_failure",
+        "final_official_url": null
+      },
+      "actual": {
+        "classification": "transient_failure",
+        "final_official_url": null,
+        "allow_auto_remove": false,
+        "observation_date": "2026-11-30",
+        "requests_used": 1
+      },
+      "passed": true
+    }
+  ]
+}
