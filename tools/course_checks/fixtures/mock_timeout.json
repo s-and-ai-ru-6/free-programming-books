@@ -1,0 +1,13 @@
+{
+  "description": "Mock timeout response — simulates a request that never completes.",
+  "request_url": "https://www.youtube.com/playlist?list=PLIrUJXSXz9cmvNZ_Y0QT-r25efmN42rm5",
+  "response": {
+    "error_type": "TimeoutError",
+    "error_message": "Timeout after 15s"
+  },
+  "expected_result": {
+    "status": "inconclusive",
+    "http_code": null,
+    "recommendation": "Request timed out. This may be transient. Do NOT remove the resource. Re-check later."
+  }
+}

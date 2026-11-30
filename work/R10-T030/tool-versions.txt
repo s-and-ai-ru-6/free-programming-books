@@ -1,0 +1,8 @@
+Python version:
+Python 3.9.6
+
+Platform:
+macOS-27.2.1-arm64-arm-64bit
+
+Git version:
+git version 2.54.0 (Apple Git-157)

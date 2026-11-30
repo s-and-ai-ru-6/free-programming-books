@@ -1,0 +1,45 @@
+{
+  "after_metadata": {
+    "entry_verified": true,
+    "format_issues_count": 0,
+    "url_status": "skipped"
+  },
+  "before_metadata": {
+    "file_exists": true,
+    "file_path": "/Users/v.vibe21/.gemini/antigravity/scratch/r10-t030-repo/tools/course_checks/fixtures/valid_entry.md",
+    "file_size_bytes": 145,
+    "total_entries_in_file": 2
+  },
+  "entry": {
+    "attribution": "UDL.no",
+    "line_number": 8,
+    "raw_line": "* [Java-programmering](https://www.youtube.com/playlist?list=PLIrUJXSXz9cmvNZ_Y0QT-r25efmN42rm5) - UDL.no",
+    "title": "Java-programmering",
+    "url": "https://www.youtube.com/playlist?list=PLIrUJXSXz9cmvNZ_Y0QT-r25efmN42rm5"
+  },
+  "entry_found": true,
+  "facts": [
+    "Entry 'Java-programmering' found at line 8.",
+    "URL: https://www.youtube.com/playlist?list=PLIrUJXSXz9cmvNZ_Y0QT-r25efmN42rm5",
+    "Attribution: UDL.no",
+    "Format check: Entry formatting conforms to CONTRIBUTING.md guidelines.",
+    "URL verification was skipped (offline mode)."
+  ],
+  "file_exists": true,
+  "format_observations": [
+    "Entry formatting conforms to CONTRIBUTING.md guidelines."
+  ],
+  "generated_at": "2026-11-30T11:20:56Z",
+  "overall_status": "PASS",
+  "recommendations": [],
+  "student_id": "2601010374",
+  "student_name": "Vaibhav Jindal",
+  "target_file": "courses/free-courses-no.md",
+  "target_title": "Java-programmering",
+  "target_url": "https://www.youtube.com/playlist?list=PLIrUJXSXz9cmvNZ_Y0QT-r25efmN42rm5",
+  "task_id": "R10-T030",
+  "url_check": {
+    "reason": "URL check skipped (--offline flag or self-test mode).",
+    "status": "skipped"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "after_metadata": {},
+  "before_metadata": {
+    "file_exists": true,
+    "file_path": "/Users/v.vibe21/.gemini/antigravity/scratch/r10-t030-repo/tools/course_checks/fixtures/missing_entry.md",
+    "file_size_bytes": 122,
+    "total_entries_in_file": 2
+  },
+  "entry": null,
+  "entry_found": false,
+  "facts": [
+    "Entry 'Java-programmering' was NOT found in 'courses/free-courses-no.md'."
+  ],
+  "file_exists": true,
+  "format_observations": [],
+  "generated_at": "2026-11-30T11:20:57Z",
+  "overall_status": "ERROR_ENTRY_NOT_FOUND",
+  "recommendations": [
+    "The entry may have been removed, renamed, or moved to a different file. Inspect the file manually."
+  ],
+  "student_id": "2601010374",
+  "student_name": "Vaibhav Jindal",
+  "target_file": "courses/free-courses-no.md",
+  "target_title": "Java-programmering",
+  "target_url": "https://www.youtube.com/playlist?list=PLIrUJXSXz9cmvNZ_Y0QT-r25efmN42rm5",
+  "task_id": "R10-T030",
+  "url_check": null
+}

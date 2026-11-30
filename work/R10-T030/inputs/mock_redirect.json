@@ -1,0 +1,16 @@
+{
+  "description": "Mock redirect response — URL redirects to a different final URL.",
+  "request_url": "https://www.youtube.com/playlist?list=PLIrUJXSXz9cmvNZ_Y0QT-r25efmN42rm5",
+  "response": {
+    "status_code": 200,
+    "final_url": "https://www.youtube.com/playlist?list=REDIRECTED_PLAYLIST_ID",
+    "redirected": true,
+    "content_type": "text/html; charset=utf-8"
+  },
+  "expected_result": {
+    "status": "reachable",
+    "http_code": 200,
+    "redirected": true,
+    "recommendation": "No action required."
+  }
+}

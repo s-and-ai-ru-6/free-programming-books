@@ -1,0 +1,14 @@
+{
+  "description": "Mock HTTP 404 Not Found — resource is confirmed unavailable.",
+  "request_url": "https://www.youtube.com/playlist?list=PLIrUJXSXz9cmvNZ_Y0QT-r25efmN42rm5",
+  "response": {
+    "error_type": "HTTPError",
+    "status_code": 404,
+    "reason": "Not Found"
+  },
+  "expected_result": {
+    "status": "unreachable",
+    "http_code": 404,
+    "recommendation": "Resource returned HTTP 404 Not Found. Verify manually before considering removal. A single failure is not sufficient grounds for removal."
+  }
+}

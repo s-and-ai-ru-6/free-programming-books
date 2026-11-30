@@ -1,0 +1,14 @@
+{
+  "description": "Mock HTTP 429 Too Many Requests — rate limiting by the server.",
+  "request_url": "https://www.youtube.com/playlist?list=PLIrUJXSXz9cmvNZ_Y0QT-r25efmN42rm5",
+  "response": {
+    "error_type": "HTTPError",
+    "status_code": 429,
+    "reason": "Too Many Requests"
+  },
+  "expected_result": {
+    "status": "inconclusive",
+    "http_code": 429,
+    "recommendation": "Temporary server response (HTTP 429). Do NOT remove the resource. Re-check later."
+  }
+}
