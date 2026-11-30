@@ -1,0 +1,8 @@
+good.md: expected pass, actual pass -> ok
+missing.md: expected fail@0, actual fail@[0] -> ok
+malformed.md: expected fail@5, actual fail@[5] -> ok
+heading_skip.md: expected fail@3, actual fail@[3] -> ok
+unsorted.md: expected fail@6, actual fail@[6] -> ok
+trailing_ws.md: expected fail@5, actual fail@[5, 5] -> ok
+duplicate.md: expected fail@6, actual fail@[6] -> ok
+SELF-TEST PASSED

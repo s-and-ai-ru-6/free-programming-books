@@ -1,0 +1,1 @@
+[PASS] line 8: entry OK in section 'Python' (lines 6-8), 1 items checked
