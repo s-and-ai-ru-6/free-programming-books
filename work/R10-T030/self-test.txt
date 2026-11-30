@@ -1,0 +1,6 @@
+good.md: expected pass -> ok
+missing.md: expected fail -> ok
+bad_id.md: expected fail -> ok
+duplicate.md: expected fail -> ok
+http_url.md: expected fail -> ok
+SELF-TEST PASSED
