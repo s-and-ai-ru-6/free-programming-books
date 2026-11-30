@@ -1,0 +1,73 @@
+{
+  "task": "R10-T043",
+  "target_file": "more/problem-sets-competitive-programming.md",
+  "total_entries_scanned": 133,
+  "scoped_entries": [
+    {
+      "line_number": 13,
+      "section": "Competitive Programming",
+      "title": "A Way to Practice Competitive Programming",
+      "url": "https://github.com/E869120/Competitive-Programming/blob/master/%5BTutorial%5D%20A%20Way%20to%20Practice%20Competitive%20Programming.pdf",
+      "normalized_url": "https://github.com/E869120/Competitive-Programming/blob/master/%5BTutorial%5D%20A%20Way%20to%20Practice%20Competitive%20Programming.pdf"
+    },
+    {
+      "line_number": 14,
+      "section": "Competitive Programming",
+      "title": "A2 Online Judge",
+      "url": "https://a2oj.netlify.app",
+      "normalized_url": "https://a2oj.netlify.app"
+    },
+    {
+      "line_number": 15,
+      "section": "Competitive Programming",
+      "title": "Algorithms for Competitive Programming",
+      "url": "https://cp-algorithms.com",
+      "normalized_url": "https://cp-algorithms.com"
+    },
+    {
+      "line_number": 100,
+      "section": "Ladders",
+      "title": "A2 Online Judge",
+      "url": "https://a2oj.netlify.app",
+      "normalized_url": "https://a2oj.netlify.app"
+    }
+  ],
+  "exact_duplicate_groups": [
+    {
+      "match_kind": "exact_duplicate",
+      "normalized_url": "https://a2oj.netlify.app",
+      "count": 2,
+      "auto_merge": false,
+      "entries": [
+        {
+          "line_number": 14,
+          "section": "Competitive Programming",
+          "title": "A2 Online Judge",
+          "url": "https://a2oj.netlify.app",
+          "normalized_url": "https://a2oj.netlify.app"
+        },
+        {
+          "line_number": 100,
+          "section": "Ladders",
+          "title": "A2 Online Judge",
+          "url": "https://a2oj.netlify.app",
+          "normalized_url": "https://a2oj.netlify.app"
+        }
+      ]
+    }
+  ],
+  "conservative_normalized_groups": [],
+  "proposed_deletions": [
+    {
+      "normalized_url": "https://a2oj.netlify.app",
+      "manually_reviewed_pair": [
+        14,
+        100
+      ],
+      "keep_line": 100,
+      "proposed_delete_line": 14,
+      "rationale": "Observed 2026-11-30: https://a2oj.netlify.app resolves (HTTP 200) to 'Static A2OJ' hosting static A2OJ Ladders. Line 100 under '### Ladders' is the accurate category; Line 14 under '### Competitive Programming' is an exact duplicate candidate pending maintainer confirmation.",
+      "auto_delete": false
+    }
+  ]
+}
