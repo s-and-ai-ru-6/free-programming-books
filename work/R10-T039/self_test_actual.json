@@ -1,0 +1,50 @@
+{
+  "task": "R10-T039",
+  "tool_version": "python 3.14.6",
+  "status": "PASS",
+  "cases_passed": 5,
+  "repo_line_number": 8,
+  "negative_assertion_verified": true,
+  "case_results": [
+    {
+      "line_number": 8,
+      "title": "Python Podcast",
+      "expected_label": "free_open",
+      "actual_label": "free_open",
+      "cited_official_url": "https://python-podcast.de/show/",
+      "passed": true
+    },
+    {
+      "line_number": 9,
+      "title": "Fixture Gated Podcast",
+      "expected_label": "registration_required",
+      "actual_label": "registration_required",
+      "cited_official_url": "https://fixture.example/login",
+      "passed": true
+    },
+    {
+      "line_number": 10,
+      "title": "Fixture Paid Podcast",
+      "expected_label": "payment_required",
+      "actual_label": "payment_required",
+      "cited_official_url": "https://fixture.example/paid",
+      "passed": true
+    },
+    {
+      "line_number": 11,
+      "title": "Fixture App Only Podcast",
+      "expected_label": "environment_required",
+      "actual_label": "environment_required",
+      "cited_official_url": "https://fixture.example/app",
+      "passed": true
+    },
+    {
+      "line_number": 12,
+      "title": "Fixture Unavailable Podcast",
+      "expected_label": "unverified",
+      "actual_label": "unverified",
+      "cited_official_url": "https://fixture.example/down",
+      "passed": true
+    }
+  ]
+}
