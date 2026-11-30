@@ -19,6 +19,16 @@ Tools: Python 3.9.6, curl 8.7.1 (x86_64-apple-darwin26.0) libcurl/8.7.1 (SecureT
 
 No catalogue change: no access note is needed. Not verified: playback of each individual video.
 
+## Access requirements (rechecked 2026-11-30)
+
+| Official resource (line) | Authentication | Registration | Payment | Environment |
+|---|---|---|---|---|
+| https://www.youtube.com/playlist?list=PLUZkVL-W-8GLVwteCNH_HNoIAhbfBHnLb (12) | not required to open the page | not required to open the page | no members-only marker found; no payment was asked | plain HTTPS request (Python urllib), no cookies or account |
+| https://www.youtube.com/playlist?list=PLjvPj4x59YBUYkNJr4kCKOXsP3NyM4-ik (13) | not required to open the page | not required to open the page | no members-only marker found; no payment was asked | plain HTTPS request (Python urllib), no cookies or account |
+| https://www.youtube.com/playlist?list=PLBGSzVCM24iHnpfOMnhuyiyEo_NGSxdPD (18) | not required to open the page | not required to open the page | no members-only marker found; no payment was asked | plain HTTPS request (Python urllib), no cookies or account |
+
+Not tested: video playback, the YouTube mobile app, regional or age restrictions. The marker search covers only the playlist page, not each video.
+
 ## Self-test
 
 Expected: exit 0. Actual: exit 0.
