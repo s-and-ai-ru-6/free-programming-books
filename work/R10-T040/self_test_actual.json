@@ -1,0 +1,12 @@
+{
+  "task": "R10-T040",
+  "tool_version": "python 3.14.6",
+  "status": "PASS",
+  "deterministic_output_verified": true,
+  "repo_source_lines": [
+    45,
+    46,
+    47
+  ],
+  "negative_assertion_verified": true
+}
