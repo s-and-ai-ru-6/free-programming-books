@@ -1,0 +1,80 @@
+[
+  {
+    "name": "HEAD 200",
+    "requests": [["HEAD", 200]],
+    "label": "http_success",
+    "attempts": ["HEAD 200"]
+  },
+  {
+    "name": "HEAD 403",
+    "requests": [["HEAD", 403]],
+    "label": "forbidden",
+    "attempts": ["HEAD 403"]
+  },
+  {
+    "name": "HEAD 404",
+    "requests": [["HEAD", 404]],
+    "label": "missing_unconfirmed",
+    "attempts": ["HEAD 404"]
+  },
+  {
+    "name": "HEAD 410",
+    "requests": [["HEAD", 410]],
+    "label": "missing_unconfirmed",
+    "attempts": ["HEAD 410"]
+  },
+  {
+    "name": "HEAD 429",
+    "requests": [["HEAD", 429]],
+    "label": "rate_limited",
+    "attempts": ["HEAD 429"]
+  },
+  {
+    "name": "HEAD 405 then GET 200",
+    "requests": [["HEAD", 405], ["GET", 200]],
+    "label": "get_fallback_success",
+    "attempts": ["HEAD 405", "GET 200"]
+  },
+  {
+    "name": "HEAD 501 then GET 200",
+    "requests": [["HEAD", 501], ["GET", 200]],
+    "label": "get_fallback_success",
+    "attempts": ["HEAD 501", "GET 200"]
+  },
+  {
+    "name": "HEAD 405 then GET 429",
+    "requests": [["HEAD", 405], ["GET", 429]],
+    "label": "rate_limited",
+    "attempts": ["HEAD 405", "GET 429"]
+  },
+  {
+    "name": "Socket read timeout",
+    "requests": [["HEAD", "socket_timeout"]],
+    "label": "timeout",
+    "attempts": ["HEAD timeout"]
+  },
+  {
+    "name": "Wrapped connection timeout",
+    "requests": [["HEAD", "wrapped_timeout"]],
+    "label": "timeout",
+    "attempts": ["HEAD timeout"]
+  },
+  {
+    "name": "Wrapped DNS failure",
+    "requests": [["HEAD", "dns_failure"]],
+    "label": "dns_failure",
+    "attempts": ["HEAD dns_failure"]
+  },
+  {
+    "name": "Wrapped connection error",
+    "requests": [["HEAD", "connection_error"]],
+    "label": "network_error",
+    "attempts": ["HEAD network_error"]
+  },
+  {
+    "name": "HEAD 503",
+    "requests": [["HEAD", 503]],
+    "label": "http_error",
+    "attempts": ["HEAD 503"]
+  }
+]
