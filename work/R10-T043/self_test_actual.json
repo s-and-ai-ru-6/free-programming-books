@@ -1,0 +1,18 @@
+{
+  "task": "R10-T043",
+  "tool_version": "python 3.14.6",
+  "status": "PASS",
+  "fixture_exact_groups": [
+    "https://example.org/judge"
+  ],
+  "fixture_conservative_groups": [
+    "https://example.org",
+    "https://example.org/Path/Item"
+  ],
+  "distinct_urls_verified": 6,
+  "repo_duplicate_pair": [
+    14,
+    100
+  ],
+  "negative_assertion_verified": true
+}

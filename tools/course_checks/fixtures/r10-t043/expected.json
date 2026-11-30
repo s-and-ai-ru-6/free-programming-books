@@ -1,0 +1,17 @@
+{
+  "exact_duplicate_urls": [
+    "https://example.org/judge"
+  ],
+  "conservative_normalized_urls": [
+    "https://example.org/Path/Item",
+    "https://example.org"
+  ],
+  "must_remain_distinct_urls": [
+    "https://example.org/problems?track=dp",
+    "https://example.org/problems?track=graphs",
+    "https://example.org/guide#part-1",
+    "https://example.org/guide#part-2",
+    "https://example.org/#/table",
+    "https://example.org/#/stats"
+  ]
+}
