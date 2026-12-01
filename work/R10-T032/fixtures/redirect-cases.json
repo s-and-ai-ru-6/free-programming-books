@@ -1,0 +1,32 @@
+{
+  "offline_200": {
+    "start": "https://example.test/course",
+    "responses": {
+      "https://example.test/course": 200
+    },
+    "expected": "success"
+  },
+  "301_to_200": {
+    "start": "https://example.test/old",
+    "responses": {
+      "https://example.test/old": [301, "/new"],
+      "https://example.test/new": 200
+    },
+    "expected": "success"
+  },
+  "redirect_loop": {
+    "start": "https://example.test/a",
+    "responses": {
+      "https://example.test/a": [301, "/b"],
+      "https://example.test/b": [302, "/a"]
+    },
+    "expected": "redirect_loop"
+  },
+  "timeout": {
+    "start": "https://example.test/slow",
+    "responses": {
+      "https://example.test/slow": "TIMEOUT"
+    },
+    "expected": "timeout"
+  }
+}

@@ -1,0 +1,14 @@
+R10-T033 Duplicate URL Report
+File: books/free-programming-books-da.md
+URLs scanned: 8
+
+EXACT DUPLICATES
+  URL: http://javabog.dk
+    Line 30: * [Objektorienteret programmering i Java](http://javabog.dk) - Jacob Nordfalk
+    Line 31: * [The Complete Reference Java](http://javabog.dk) - Swaminaryan
+
+CONSERVATIVE NORMALIZATION MATCHES
+  None found.
+
+Review every candidate manually before changing catalogue entries.
+No URLs have been removed or modified.

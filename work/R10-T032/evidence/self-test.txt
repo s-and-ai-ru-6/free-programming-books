@@ -1,0 +1,11 @@
+test_301_to_200 (__main__.RedirectTests) ... ok
+test_login_wall (__main__.RedirectTests) ... ok
+test_offline_200 (__main__.RedirectTests) ... ok
+test_redirect_loop (__main__.RedirectTests) ... ok
+test_request_budget (__main__.RedirectTests) ... ok
+test_timeout (__main__.RedirectTests) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.000s
+
+OK

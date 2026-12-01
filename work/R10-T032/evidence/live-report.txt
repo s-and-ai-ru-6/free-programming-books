@@ -1,0 +1,28 @@
+R10-T032 Redirect Verification Report
+File: /Users/v.vibe21/S-AI/courses/free-courses-bn.md
+Selected entries found: 3
+
+Line 52: Android Bangla Tutorials
+  * [Android Bangla Tutorials](https://www.youtube.com/playlist?list=PLgH5QX0i9K3p9xzYLFGdfYliIRBLVDRV5) - Anisul Islam
+  LIVE RESULT: success
+  Final URL: https://www.youtube.com/playlist?list=PLgH5QX0i9K3p9xzYLFGdfYliIRBLVDRV5
+  Redirect chain: https://www.youtube.com/playlist?list=PLgH5QX0i9K3p9xzYLFGdfYliIRBLVDRV5
+  Detail: None
+
+Line 53: Android Firebase Bangla Tutorials
+  * [Android Firebase Bangla Tutorials](https://www.youtube.com/playlist?list=PLgH5QX0i9K3oDurEmECb5U_BZ1hrLaHx-) - Anisul Islam
+  LIVE RESULT: success
+  Final URL: https://www.youtube.com/playlist?list=PLgH5QX0i9K3oDurEmECb5U_BZ1hrLaHx-
+  Redirect chain: https://www.youtube.com/playlist?list=PLgH5QX0i9K3oDurEmECb5U_BZ1hrLaHx-
+  Detail: None
+
+Line 54: Android SQLite Database Bangla Tutorials
+  * [Android SQLite Database Bangla Tutorials](https://www.youtube.com/playlist?list=PLgH5QX0i9K3oJBRutwsFgUKrKJCjv9K3p) - Anisul Islam
+  LIVE RESULT: success
+  Final URL: https://www.youtube.com/playlist?list=PLgH5QX0i9K3oJBRutwsFgUKrKJCjv9K3p
+  Redirect chain: https://www.youtube.com/playlist?list=PLgH5QX0i9K3oJBRutwsFgUKrKJCjv9K3p
+  Detail: None
+
+All three assigned entries were found.
+Observation date: 2026-12-01T07:10:29+05:30
+No catalogue links were changed.
