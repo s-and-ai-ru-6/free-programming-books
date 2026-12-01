@@ -1,0 +1,11 @@
+test_different_paths_remain_distinct (__main__.DuplicateCheckerTests) ... ok
+test_exact_duplicates (__main__.DuplicateCheckerTests) ... ok
+test_meaningful_fragments_remain_distinct (__main__.DuplicateCheckerTests) ... ok
+test_normalization_preserves_reserved_encoding (__main__.DuplicateCheckerTests) ... ok
+test_query_parameters_remain_distinct (__main__.DuplicateCheckerTests) ... ok
+test_safe_normalization (__main__.DuplicateCheckerTests) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.000s
+
+OK
