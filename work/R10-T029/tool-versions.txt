@@ -1,0 +1,4 @@
+Python 3.9.6
+git version 2.54.0 (Apple Git-157)
+Darwin 27.2.0
+Tue Dec  1 00:35:37 UTC 2026

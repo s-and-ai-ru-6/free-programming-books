@@ -1,0 +1,29 @@
+[
+  {
+    "source_url": "https://lectii.utm.md/courses/structuri-de-date-si-algoritmi/",
+    "checked_at": "2026-12-01T00:34:53+00:00",
+    "http_status": 403,
+    "final_url": "https://lectii.utm.md/courses/structuri-de-date-si-algoritmi/",
+    "label": "unverified",
+    "reason": "HTTP 403 (may be bot blocking or an access wall; not conclusive)",
+    "signals": []
+  },
+  {
+    "source_url": "https://lectii.utm.md/courses/programarea-calculatoarelor/",
+    "checked_at": "2026-12-01T00:34:54+00:00",
+    "http_status": 403,
+    "final_url": "https://lectii.utm.md/courses/programarea-calculatoarelor/",
+    "label": "unverified",
+    "reason": "HTTP 403 (may be bot blocking or an access wall; not conclusive)",
+    "signals": []
+  },
+  {
+    "source_url": "https://lectii.utm.md/courses/programarea-orientata-pe-obiecte/",
+    "checked_at": "2026-12-01T00:34:56+00:00",
+    "http_status": 403,
+    "final_url": "https://lectii.utm.md/courses/programarea-orientata-pe-obiecte/",
+    "label": "unverified",
+    "reason": "HTTP 403 (may be bot blocking or an access wall; not conclusive)",
+    "signals": []
+  }
+]

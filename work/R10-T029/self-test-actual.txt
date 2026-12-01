@@ -1,0 +1,24 @@
+good.md: expected pass, actual pass -> ok
+with_note.md: expected pass, actual pass -> ok
+missing.md: expected fail@0, actual fail@[0] -> ok
+malformed.md: expected fail@5, actual fail@[5] -> ok
+unsorted.md: expected fail@7, actual fail@[7] -> ok
+cred_url.md: expected fail@5, actual fail@[5, 5] -> ok
+obs_open.json: expected no-barrier-signals, actual no-barrier-signals -> ok
+obs_open.json evidence: fixed keys, no body, no query string -> ok
+obs_login_redirect.json: expected login-required, actual login-required -> ok
+obs_login_redirect.json evidence: fixed keys, no body, no query string -> ok
+obs_register.json: expected registration-signals, actual registration-signals -> ok
+obs_register.json evidence: fixed keys, no body, no query string -> ok
+obs_payment.json: expected payment-signals, actual payment-signals -> ok
+obs_payment.json evidence: fixed keys, no body, no query string -> ok
+obs_timeout.json: expected unverified, actual unverified -> ok
+obs_timeout.json evidence: fixed keys, no body, no query string -> ok
+unverified wording: labelled unverified, not free/broken -> ok
+obs_403.json: expected unverified, actual unverified -> ok
+obs_403.json evidence: fixed keys, no body, no query string -> ok
+unverified wording: labelled unverified, not free/broken -> ok
+good.md + login: 3 warnings (missing access note) -> ok
+with_note.md + login: 1 entry has no access note, 1 warning -> ok
+with_note.md + open: 2 entries have notes, 2 warnings -> ok
+SELF-TEST PASSED
