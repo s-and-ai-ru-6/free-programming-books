@@ -1,0 +1,106 @@
+{
+  "entries": [
+    {
+      "line_number": 239,
+      "category": "ABAP",
+      "title": "SAP AWS Technical Documentation",
+      "url": "https://aws.amazon.com/sap/docs/",
+      "declared_subject": null
+    },
+    {
+      "line_number": 240,
+      "category": "ABAP",
+      "title": "SAP Code Style Guides - Clean ABAP",
+      "url": "https://github.com/SAP/styleguides/blob/master/clean-abap/CleanABAP.md",
+      "declared_subject": null
+    },
+    {
+      "line_number": 245,
+      "category": "Ada",
+      "title": "A Guide to Ada for C and C++ Programmers",
+      "url": "https://www.cs.uni.edu/~mccormic/4740/guide-c2ada.pdf",
+      "declared_subject": null
+    },
+    {
+      "line_number": 246,
+      "category": "Ada",
+      "title": "Ada 95: The Craft of Object-Oriented Programming",
+      "url": "https://www.adaic.org/resources/add_content/docs/craft/html/contents.htm",
+      "declared_subject": null
+    },
+    {
+      "line_number": 247,
+      "category": "Ada",
+      "title": "Ada Distilled",
+      "url": "http://www.adapower.com/pdfs/AdaDistilled07-27-2003.pdf",
+      "declared_subject": null
+    },
+    {
+      "line_number": 248,
+      "category": "Ada",
+      "title": "Ada for the C++ or Java Developer",
+      "url": "https://learn.adacore.com/courses/Ada_For_The_CPP_Java_Developer/",
+      "declared_subject": null
+    },
+    {
+      "line_number": 249,
+      "category": "Ada",
+      "title": "Ada Programming",
+      "url": "https://en.wikibooks.org/wiki/Ada_Programming",
+      "declared_subject": null
+    },
+    {
+      "line_number": 250,
+      "category": "Ada",
+      "title": "Ada Reference Manual - ISO/IEC 8652:2012(E) Language and Standard Libraries",
+      "url": "http://www.ada-auth.org/standards/12rm/RM-Final.pdf",
+      "declared_subject": null
+    },
+    {
+      "line_number": 251,
+      "category": "Ada",
+      "title": "Introduction To Ada",
+      "url": "https://learn.adacore.com/courses/intro-to-ada/index.html",
+      "declared_subject": null
+    },
+    {
+      "line_number": 252,
+      "category": "Ada",
+      "title": "Introduction To SPARK",
+      "url": "https://learn.adacore.com/courses/SPARK_for_the_MISRA_C_Developer/index.html",
+      "declared_subject": null
+    },
+    {
+      "line_number": 253,
+      "category": "Ada",
+      "title": "The Big Online Book of Linux Ada Programming",
+      "url": "https://www.pegasoft.ca/resources/boblap/book.html",
+      "declared_subject": null
+    }
+  ],
+  "misplaced": [],
+  "repeated_headings": [],
+  "selected_entries": [
+    {
+      "line_number": 239,
+      "category": "ABAP",
+      "title": "SAP AWS Technical Documentation",
+      "url": "https://aws.amazon.com/sap/docs/",
+      "declared_subject": null
+    },
+    {
+      "line_number": 240,
+      "category": "ABAP",
+      "title": "SAP Code Style Guides - Clean ABAP",
+      "url": "https://github.com/SAP/styleguides/blob/master/clean-abap/CleanABAP.md",
+      "declared_subject": null
+    },
+    {
+      "line_number": 245,
+      "category": "Ada",
+      "title": "A Guide to Ada for C and C++ Programmers",
+      "url": "https://www.cs.uni.edu/~mccormic/4740/guide-c2ada.pdf",
+      "declared_subject": null
+    }
+  ]
+}
