@@ -1,0 +1,9 @@
+[PASS] offline_200_ok: got=direct_ok expected=direct_ok final=https://example.org/book.pdf
+[PASS] offline_301_to_200_moved: got=moved_resource expected=moved_resource final=https://example.org/new-book.pdf
+[PASS] offline_redirect_loop: got=redirect_loop expected=redirect_loop final=None
+[PASS] offline_timeout_transient: got=transient_failure expected=transient_failure final=None
+[PASS] offline_login_wall: got=login_wall expected=login_wall final=https://example.org/login?next=/private.pdf
+Scoped entries matched: 3/3
+  - L84: Введение в методы машинной обработки данных (https://mkurnosov.net/files/dsa-book-2020.pdf)
+  - L85: Операционные системы (https://vseloved.github.io/pdf/os-ru.pdf)
+  - L135: Документация по Markdown: Спецификация стандарта языка текстовой разметки (https://github.com/Cultus-Tenebrae/Markdown-documentation/releases/latest)

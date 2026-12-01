@@ -1,0 +1,55 @@
+[
+  {
+    "title": "Введение в методы машинной обработки данных",
+    "url": "https://mkurnosov.net/files/dsa-book-2020.pdf",
+    "line_number": 84,
+    "classification": "direct_ok",
+    "final_url": "https://mkurnosov.net/files/dsa-book-2020.pdf",
+    "hops": [
+      {
+        "url": "https://mkurnosov.net/files/dsa-book-2020.pdf",
+        "status": 200,
+        "location": null
+      }
+    ],
+    "recommendation": "Keep entry as-is (HTTP 200 OK).",
+    "observation_date": "2026-12-01"
+  },
+  {
+    "title": "Операционные системы",
+    "url": "https://vseloved.github.io/pdf/os-ru.pdf",
+    "line_number": 85,
+    "classification": "direct_ok",
+    "final_url": "https://vseloved.github.io/pdf/os-ru.pdf",
+    "hops": [
+      {
+        "url": "https://vseloved.github.io/pdf/os-ru.pdf",
+        "status": 200,
+        "location": null
+      }
+    ],
+    "recommendation": "Keep entry as-is (HTTP 200 OK).",
+    "observation_date": "2026-12-01"
+  },
+  {
+    "title": "Документация по Markdown: Спецификация стандарта языка текстовой разметки",
+    "url": "https://github.com/Cultus-Tenebrae/Markdown-documentation/releases/latest",
+    "line_number": 135,
+    "classification": "moved_resource",
+    "final_url": "https://github.com/Cultus-Tenebrae/Markdown-documentation/releases/tag/Release-v1.10.1",
+    "hops": [
+      {
+        "url": "https://github.com/Cultus-Tenebrae/Markdown-documentation/releases/latest",
+        "status": 302,
+        "location": "https://github.com/Cultus-Tenebrae/Markdown-documentation/releases/tag/Release-v1.10.1"
+      },
+      {
+        "url": "https://github.com/Cultus-Tenebrae/Markdown-documentation/releases/tag/Release-v1.10.1",
+        "status": 200,
+        "location": null
+      }
+    ],
+    "recommendation": "Verify in browser before editing; final URL is https://github.com/Cultus-Tenebrae/Markdown-documentation/releases/tag/Release-v1.10.1 (observed 2026-12-01). Do not auto-replace dynamic /releases/latest links.",
+    "observation_date": "2026-12-01"
+  }
+]

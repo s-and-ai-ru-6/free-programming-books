@@ -1,0 +1,61 @@
+{
+  "observation_date": "2026-12-01",
+  "cases": [
+    {
+      "name": "offline_200_ok",
+      "start_url": "https://example.org/book.pdf",
+      "expected_classification": "direct_ok",
+      "expected_final_url": "https://example.org/book.pdf",
+      "responses": {
+        "https://example.org/book.pdf": { "status": 200 }
+      }
+    },
+    {
+      "name": "offline_301_to_200_moved",
+      "start_url": "https://example.org/old-book.pdf",
+      "expected_classification": "moved_resource",
+      "expected_final_url": "https://example.org/new-book.pdf",
+      "responses": {
+        "https://example.org/old-book.pdf": {
+          "status": 301,
+          "location": "https://example.org/new-book.pdf"
+        },
+        "https://example.org/new-book.pdf": { "status": 200 }
+      }
+    },
+    {
+      "name": "offline_redirect_loop",
+      "start_url": "https://example.org/loop-a",
+      "expected_classification": "redirect_loop",
+      "responses": {
+        "https://example.org/loop-a": {
+          "status": 302,
+          "location": "https://example.org/loop-b"
+        },
+        "https://example.org/loop-b": {
+          "status": 302,
+          "location": "https://example.org/loop-a"
+        }
+      }
+    },
+    {
+      "name": "offline_timeout_transient",
+      "start_url": "https://example.org/slow.pdf",
+      "expected_classification": "transient_failure",
+      "responses": {
+        "https://example.org/slow.pdf": { "status": "error:TimeoutError" }
+      }
+    },
+    {
+      "name": "offline_login_wall",
+      "start_url": "https://example.org/private.pdf",
+      "expected_classification": "login_wall",
+      "responses": {
+        "https://example.org/private.pdf": {
+          "status": 302,
+          "location": "https://example.org/login?next=/private.pdf"
+        }
+      }
+    }
+  ]
+}
