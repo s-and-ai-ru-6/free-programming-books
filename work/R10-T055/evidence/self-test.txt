@@ -1,0 +1,7 @@
+[PASS] fixture_valid_entries_pass
+[PASS] fixture_missing_title_fails
+[PASS] fixture_missing_url_fails
+Scoped entries matched: 3/3
+  - L62: Atariarchives.org (https://www.atariarchives.org) valid=True
+  - L63: Bento (https://www.bento.io) valid=True
+  - L64: Bitsavers.org (http://bitsavers.trailing-edge.com) valid=True

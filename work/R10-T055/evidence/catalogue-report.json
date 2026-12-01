@@ -1,0 +1,33 @@
+{
+  "source": "/Users/shivraj/Downloads/githhw/R10-T055/books/free-programming-books-subjects.md",
+  "section": "### 0 - Meta-Lists",
+  "selected_entries": [
+    {
+      "line_number": 62,
+      "section": "### 0 - Meta-Lists",
+      "title": "Atariarchives.org",
+      "url": "https://www.atariarchives.org",
+      "description": "Atariarchives.org makes books, information, and software for Atari and other classic computers available on the Web.",
+      "valid": true,
+      "errors": []
+    },
+    {
+      "line_number": 63,
+      "section": "### 0 - Meta-Lists",
+      "title": "Bento",
+      "url": "https://www.bento.io",
+      "description": null,
+      "valid": true,
+      "errors": []
+    },
+    {
+      "line_number": 64,
+      "section": "### 0 - Meta-Lists",
+      "title": "Bitsavers.org",
+      "url": "http://bitsavers.trailing-edge.com",
+      "description": null,
+      "valid": true,
+      "errors": []
+    }
+  ]
+}
