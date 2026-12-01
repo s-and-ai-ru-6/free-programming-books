@@ -1,0 +1,8 @@
+[PASS] exact_duplicate_detected
+[PASS] conservative_normalization_detected
+[PASS] query_params_kept_distinct
+[PASS] fragments_kept_distinct
+Scoped entries matched: 3/3
+  - L8: Better Software Design (https://bettersoftwaredesign.pl)
+  - L9: Biznes Myśli (https://www.youtube.com/playlist?list=PLYQwwHlHNdgjSEgrmGv0fbHuxd5p7f5qA)
+  - L10: Chwila Dla Admina (https://www.youtube.com/playlist?list=PLdHokABybL4nu6h5C3ig4XSG2Ni6XeED0)

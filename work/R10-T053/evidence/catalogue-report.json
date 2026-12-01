@@ -1,0 +1,31 @@
+{
+  "source": "/Users/shivraj/Downloads/githhw/R10-T053/casts/free-podcasts-screencasts-pl.md",
+  "section": "### Niezależne od języka programowania",
+  "selected_entries": [
+    {
+      "line_number": 8,
+      "section": "### Niezależne od języka programowania",
+      "title": "Better Software Design",
+      "url": "https://bettersoftwaredesign.pl",
+      "normalized_url": "https://bettersoftwaredesign.pl/"
+    },
+    {
+      "line_number": 9,
+      "section": "### Niezależne od języka programowania",
+      "title": "Biznes Myśli",
+      "url": "https://www.youtube.com/playlist?list=PLYQwwHlHNdgjSEgrmGv0fbHuxd5p7f5qA",
+      "normalized_url": "https://www.youtube.com/playlist?list=PLYQwwHlHNdgjSEgrmGv0fbHuxd5p7f5qA"
+    },
+    {
+      "line_number": 10,
+      "section": "### Niezależne od języka programowania",
+      "title": "Chwila Dla Admina",
+      "url": "https://www.youtube.com/playlist?list=PLdHokABybL4nu6h5C3ig4XSG2Ni6XeED0",
+      "normalized_url": "https://www.youtube.com/playlist?list=PLdHokABybL4nu6h5C3ig4XSG2Ni6XeED0"
+    }
+  ],
+  "duplicates": {
+    "exact_duplicates": [],
+    "normalized_duplicates": []
+  }
+}
