@@ -1,0 +1,72 @@
+{
+  "task": "R10-T050",
+  "section": "#### Latex",
+  "records": [
+    {
+      "line_number": 8,
+      "section": "#### Latex",
+      "observed_facts": {
+        "source_line": 8,
+        "title_present": true,
+        "https_scheme": true,
+        "format_suffix_present": true
+      },
+      "before_metadata": {
+        "title": "LaTeX for nybegynnere",
+        "url": "https://www.mn.uio.no/ifi/tjenester/it/hjelp/latex/latex-for-nybegynnere.pdf",
+        "suffix": "Dag Langmyhr (PDF)"
+      },
+      "after_metadata": {
+        "title": "LaTeX for nybegynnere",
+        "url": "https://www.mn.uio.no/ifi/tjenester/it/hjelp/latex/latex-for-nybegynnere.pdf",
+        "suffix": "Dag Langmyhr (PDF)"
+      },
+      "manual_decision": "keep_unchanged",
+      "recommendation": "Entry has valid title, HTTPS URL, author, and (PDF) tag; keep as-is."
+    },
+    {
+      "line_number": 9,
+      "section": "#### Latex",
+      "observed_facts": {
+        "source_line": 9,
+        "title_present": true,
+        "https_scheme": true,
+        "format_suffix_present": true
+      },
+      "before_metadata": {
+        "title": "LaTeX for viderekomne",
+        "url": "https://www.mn.uio.no/ifi/tjenester/it/hjelp/latex/latex-videre.pdf",
+        "suffix": "Dag Langmyhr (PDF)"
+      },
+      "after_metadata": {
+        "title": "LaTeX for viderekomne",
+        "url": "https://www.mn.uio.no/ifi/tjenester/it/hjelp/latex/latex-videre.pdf",
+        "suffix": "Dag Langmyhr (PDF)"
+      },
+      "manual_decision": "keep_unchanged",
+      "recommendation": "Entry has valid title, HTTPS URL, author, and (PDF) tag; keep as-is."
+    },
+    {
+      "line_number": 10,
+      "section": "#### Latex",
+      "observed_facts": {
+        "source_line": 10,
+        "title_present": true,
+        "https_scheme": true,
+        "format_suffix_present": true
+      },
+      "before_metadata": {
+        "title": "Lokal guide til farger i LaTeX",
+        "url": "https://www.mn.uio.no/ifi/tjenester/it/hjelp/latex/farger.pdf",
+        "suffix": "Dag Langmyhr (PDF)"
+      },
+      "after_metadata": {
+        "title": "Lokal guide til farger i LaTeX",
+        "url": "https://www.mn.uio.no/ifi/tjenester/it/hjelp/latex/farger.pdf",
+        "suffix": "Dag Langmyhr (PDF)"
+      },
+      "manual_decision": "keep_unchanged",
+      "recommendation": "Entry has valid title, HTTPS URL, author, and (PDF) tag; keep as-is."
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "observation_date": "2026-12-01",
+  "decisions": {
+    "https://www.mn.uio.no/ifi/tjenester/it/hjelp/latex/latex-for-nybegynnere.pdf": {
+      "manual_decision": "keep_unchanged",
+      "recommendation": "Entry has valid title, HTTPS URL, author, and (PDF) tag; keep as-is."
+    },
+    "https://www.mn.uio.no/ifi/tjenester/it/hjelp/latex/latex-videre.pdf": {
+      "manual_decision": "keep_unchanged",
+      "recommendation": "Entry has valid title, HTTPS URL, author, and (PDF) tag; keep as-is."
+    },
+    "https://www.mn.uio.no/ifi/tjenester/it/hjelp/latex/farger.pdf": {
+      "manual_decision": "keep_unchanged",
+      "recommendation": "Entry has valid title, HTTPS URL, author, and (PDF) tag; keep as-is."
+    }
+  }
+}
